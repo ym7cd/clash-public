@@ -1,0 +1,6 @@
+payload:
+  # ── 国际券商补充域名（上游 MetaCubeX/meta-rules-dat 未收录部分）──
+  - "+.ibllc.com.cn"       # IBKR 大陆深圳网关
+  - "+.ibkr.com.cn"        # IBKR 中国官网
+  - "+.tos.mx"             # 嘉信 thinkorswim 共享配置
+  - "+.moomoobull.com"     # Moomoo 国际平台
