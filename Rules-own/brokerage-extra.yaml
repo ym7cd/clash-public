@@ -4,3 +4,4 @@ payload:
   - "+.ibkr.com.cn"        # IBKR 中国官网
   - "+.tos.mx"             # 嘉信 thinkorswim 共享配置
   - "+.moomoobull.com"     # Moomoo 国际平台
+  - "+.guorn.com"          # 果仁网（量化选股 / 回测，含 www / k / video 等子域）
